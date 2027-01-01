@@ -10,7 +10,7 @@ NIO Mate currently supports accounts in mainland China only.
 
 ## What you need
 
-- The Docker version of NIO Mate with a "Home Assistant" page in its settings (any version after v2.14.0). For the Mac app, see [Cars over MQTT](#cars-over-mqtt).
+- The Docker version of NIO Mate, v2.15.0 or later. For the Mac app, see [Cars over MQTT](#cars-over-mqtt).
 - Home Assistant 2025.12 or later.
 
 ## Install

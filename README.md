@@ -8,7 +8,7 @@
 
 ## 需要什么
 
-- NIO Mate 的 Docker 版，设置里要有「Home Assistant」这一页（v2.14.0 之后的版本）。Mac 版见[用 MQTT 接入](#用-mqtt-接入)。
+- NIO Mate 的 Docker 版，v2.15.0 或更新。Mac 版见[用 MQTT 接入](#用-mqtt-接入)。
 - Home Assistant 2025.12 或更新。
 
 ## 安装
