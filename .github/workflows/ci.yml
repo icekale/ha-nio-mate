@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  public:
 
 permissions:
   contents: read
@@ -15,6 +16,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: home-assistant/actions/hassfest@master
+
+  # HACS checks public repositories only. `public` above runs it on the day this one opens.
+  hacs:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
       - uses: hacs/action@main
         with:
           category: integration

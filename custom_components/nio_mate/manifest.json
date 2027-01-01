@@ -1,8 +1,10 @@
 {
   "domain": "nio_mate",
   "name": "NIO Mate",
+  "categories": ["vehicles_transport.cars_evs"],
   "codeowners": ["@icekale"],
   "config_flow": true,
+  "connectivity": ["network"],
   "dependencies": ["frontend", "http", "lovelace"],
   "documentation": "https://github.com/icekale/ha-nio-mate",
   "integration_type": "hub",
