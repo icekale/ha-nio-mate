@@ -85,7 +85,7 @@ actions:
 
 ## 用 MQTT 接入
 
-NIO Mate 的 Mac 版只回答本机，要先通过 MQTT 接入：在 NIO Mate 的「设置 → 同步与设置 → MQTT」填好服务器，Home Assistant 连接同一台服务器后会自动出现车辆。
+NIO Mate 的 Mac 版只回答本机，要先通过 MQTT 接入：在 NIO Mate 的「设置 → 同步与设置 → Home Assistant」里的 MQTT 部分填好服务器（v2.16.0 及以前是单独的「MQTT」一页），Home Assistant 连接同一台服务器后会自动出现车辆。
 
 想用这张卡片，就再添加 NIO Mate 集成，选「只用卡片，车辆已经通过 MQTT 接入」。
 

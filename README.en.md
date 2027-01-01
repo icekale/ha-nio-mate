@@ -87,7 +87,7 @@ actions:
 
 ## Cars over MQTT
 
-The Mac app of NIO Mate only answers its own Mac, so its cars arrive over MQTT. Enter your MQTT server in NIO Mate under **Settings → Sync & settings → MQTT**. Once Home Assistant uses the same server, the cars appear on their own.
+The Mac app of NIO Mate only answers its own Mac, so its cars arrive over MQTT. Enter your MQTT server in NIO Mate under **Settings → Sync & settings → Home Assistant**, in the MQTT part (v2.16.0 and earlier have a separate **MQTT** page). Once Home Assistant uses the same server, the cars appear on their own.
 
 To use the card with them, add the NIO Mate integration and choose **Only the card, my cars arrive over MQTT**.
 
