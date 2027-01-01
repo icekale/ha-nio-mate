@@ -1,0 +1,13 @@
+{
+  "domain": "nio_mate",
+  "name": "NIO Mate",
+  "codeowners": ["@icekale"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "lovelace"],
+  "documentation": "https://github.com/icekale/ha-nio-mate",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/icekale/ha-nio-mate/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

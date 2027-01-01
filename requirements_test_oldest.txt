@@ -1,0 +1,4 @@
+# Home Assistant 2025.12, the oldest version this runs on
+pytest-homeassistant-custom-component==0.13.301
+home-assistant-frontend==20251203.3
+habluetooth==5.7.0

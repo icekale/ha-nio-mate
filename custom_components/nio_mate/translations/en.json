@@ -1,0 +1,282 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This server has been added already.",
+      "card_present": "NIO Mate has been added already, and the card is there.",
+      "nothing_to_change": "This entry only brings the card. There is nothing to change.",
+      "reauth_successful": "The new key has been saved.",
+      "reconfigure_successful": "Saved."
+    },
+    "error": {
+      "cannot_connect": "This address can't be reached. Check that the device running Home Assistant can open it.",
+      "invalid_auth": "The key is wrong or has been replaced.",
+      "invalid_url": "This is not an address. It should look like 192.168.1.10:17861",
+      "no_account": "This NIO Mate has no owner account yet and only answers its own machine. Open its page and create one first.",
+      "no_cars": "{{PASSWORD_7c8bkzht}}, but NIO Mate has not read any car yet. Sign in to your NIO account there and wait for the first reading.",
+      "too_old": "There is no NIO Mate at this address that supports Home Assistant. Check the address or update NIO Mate.",
+      "turned_off": "Home Assistant is not turned on in NIO Mate. Make a key first."
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "A new key is needed",
+        "description": "{url} no longer accepts the key. Make a key in NIO Mate under Settings → Sync & settings → Home Assistant, and enter it here.",
+        "data": {
+          "api_key": "Key"
+        },
+        "data_description": {
+          "api_key": "Starts with nm_ and is shown only once, when it is made"
+        }
+      },
+      "reconfigure": {
+        "title": "NIO Mate",
+        "description": "Make a key in NIO Mate under Settings → Sync & settings → Home Assistant, and enter it here.",
+        "data": {
+          "url": "Address",
+          "api_key": "Key"
+        },
+        "data_description": {
+          "url": "Where you open NIO Mate in the browser, such as 192.168.1.10:17861",
+          "api_key": "Starts with nm_ and is shown only once, when it is made"
+        }
+      },
+      "server": {
+        "title": "NIO Mate",
+        "description": "Make a key in NIO Mate under Settings → Sync & settings → Home Assistant, and enter it here.",
+        "data": {
+          "url": "Address",
+          "api_key": "Key"
+        },
+        "data_description": {
+          "url": "Where you open NIO Mate in the browser, such as 192.168.1.10:17861",
+          "api_key": "Starts with nm_ and is shown only once, when it is made"
+        }
+      },
+      "user": {
+        "title": "NIO Mate",
+        "menu_options": {
+          "server": "Connect to NIO Mate (Docker version)",
+          "card": "Only the card, my cars arrive over MQTT"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "locked": {
+        "name": "Door lock"
+      },
+      "charging": {
+        "name": "Charging"
+      },
+      "doors_open": {
+        "name": "Doors or lids open"
+      },
+      "windows_open": {
+        "name": "Windows open"
+      },
+      "door_front_left": {
+        "name": "Front left door"
+      },
+      "door_front_right": {
+        "name": "Front right door"
+      },
+      "door_rear_left": {
+        "name": "Rear left door"
+      },
+      "door_rear_right": {
+        "name": "Rear right door"
+      },
+      "hood": {
+        "name": "Hood"
+      },
+      "trunk": {
+        "name": "Tailgate"
+      },
+      "charge_port": {
+        "name": "Charge port"
+      },
+      "window_front_left": {
+        "name": "Front left window"
+      },
+      "window_front_right": {
+        "name": "Front right window"
+      },
+      "window_rear_left": {
+        "name": "Rear left window"
+      },
+      "window_rear_right": {
+        "name": "Rear right window"
+      },
+      "sunroof": {
+        "name": "Sunroof"
+      },
+      "guard_mode": {
+        "name": "Guard mode"
+      },
+      "camping_mode": {
+        "name": "Camping mode"
+      },
+      "pet_mode": {
+        "name": "Pet mode"
+      },
+      "power_hold": {
+        "name": "Stay powered"
+      },
+      "climate": {
+        "name": "Climate"
+      },
+      "battery_preheating": {
+        "name": "Battery preheating"
+      },
+      "battery_warming": {
+        "name": "Battery warming"
+      },
+      "update_available": {
+        "name": "Update available"
+      },
+      "fetch_problem": {
+        "name": "Reading problem"
+      },
+      "connected": {
+        "name": "Car connected"
+      },
+      "awake": {
+        "name": "Infotainment online"
+      }
+    },
+    "device_tracker": {
+      "location": {
+        "name": "Location"
+      }
+    },
+    "image": {
+      "picture": {
+        "name": "Picture"
+      }
+    },
+    "sensor": {
+      "soc": {
+        "name": "Battery"
+      },
+      "range": {
+        "name": "Rated range"
+      },
+      "actual_range": {
+        "name": "Actual range"
+      },
+      "range_achieved": {
+        "name": "Range achieved"
+      },
+      "mileage": {
+        "name": "Odometer"
+      },
+      "state": {
+        "name": "State",
+        "state": {
+          "driving": "Driving",
+          "charging": "Charging",
+          "parked": "Parked",
+          "swap": "Swapping battery"
+        }
+      },
+      "state_since": {
+        "name": "Current state since"
+      },
+      "geofence": {
+        "name": "Geofence"
+      },
+      "inside_temp": {
+        "name": "Inside temperature"
+      },
+      "outside_temp": {
+        "name": "Outside temperature"
+      },
+      "charging_power": {
+        "name": "Charging power"
+      },
+      "charging_voltage": {
+        "name": "Charging voltage"
+      },
+      "charging_current": {
+        "name": "Charging current"
+      },
+      "charge_minutes_left": {
+        "name": "Time to full"
+      },
+      "charge_full_at": {
+        "name": "Full at"
+      },
+      "charge_limit": {
+        "name": "Charge limit"
+      },
+      "charge_energy_added": {
+        "name": "Energy of last charge"
+      },
+      "tyre_front_left": {
+        "name": "Front left tyre pressure"
+      },
+      "tyre_front_right": {
+        "name": "Front right tyre pressure"
+      },
+      "tyre_rear_left": {
+        "name": "Rear left tyre pressure"
+      },
+      "tyre_rear_right": {
+        "name": "Rear right tyre pressure"
+      },
+      "tyre_temp_front_left": {
+        "name": "Front left tyre temperature"
+      },
+      "tyre_temp_front_right": {
+        "name": "Front right tyre temperature"
+      },
+      "tyre_temp_rear_left": {
+        "name": "Rear left tyre temperature"
+      },
+      "tyre_temp_rear_right": {
+        "name": "Rear right tyre temperature"
+      },
+      "sampled_at": {
+        "name": "Status time"
+      },
+      "lv_battery_front": {
+        "name": "Front 12 V battery"
+      },
+      "lv_battery_rear": {
+        "name": "Rear 12 V battery"
+      },
+      "software_version": {
+        "name": "Software version"
+      },
+      "update_download": {
+        "name": "Update download"
+      },
+      "update_install": {
+        "name": "Update installation"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "NIO Mate can't be read: {error}"
+    },
+    "invalid_auth": {
+      "message": "The key is wrong or has been replaced."
+    },
+    "no_account": {
+      "message": "This NIO Mate has no owner account yet."
+    },
+    "too_old": {
+      "message": "There is no NIO Mate at this address that supports Home Assistant: {error}"
+    },
+    "turned_off": {
+      "message": "Home Assistant is turned off in NIO Mate."
+    }
+  },
+  "issues": {
+    "login_ended": {
+      "title": "The NIO sign-in has expired",
+      "description": "{cars}: no more updates. Open NIO Mate and sign in again. This notice then goes away by itself."
+    }
+  }
+}

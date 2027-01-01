@@ -1,0 +1,172 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "doors_open": {
+        "default": "mdi:car-door",
+        "state": {
+          "on": "mdi:car-door"
+        }
+      },
+      "door_front_left": {
+        "default": "mdi:car-door",
+        "state": {
+          "on": "mdi:car-door"
+        }
+      },
+      "door_front_right": {
+        "default": "mdi:car-door",
+        "state": {
+          "on": "mdi:car-door"
+        }
+      },
+      "door_rear_left": {
+        "default": "mdi:car-door",
+        "state": {
+          "on": "mdi:car-door"
+        }
+      },
+      "door_rear_right": {
+        "default": "mdi:car-door",
+        "state": {
+          "on": "mdi:car-door"
+        }
+      },
+      "hood": {
+        "default": "mdi:car",
+        "state": {
+          "on": "mdi:car-lifted-pickup"
+        }
+      },
+      "trunk": {
+        "default": "mdi:car-back",
+        "state": {
+          "on": "mdi:car-back"
+        }
+      },
+      "charge_port": {
+        "default": "mdi:ev-plug-type2",
+        "state": {
+          "on": "mdi:ev-plug-type2"
+        }
+      },
+      "guard_mode": {
+        "default": "mdi:shield-outline",
+        "state": {
+          "on": "mdi:shield-car"
+        }
+      },
+      "camping_mode": {
+        "default": "mdi:tent",
+        "state": {
+          "on": "mdi:tent"
+        }
+      },
+      "pet_mode": {
+        "default": "mdi:paw-outline",
+        "state": {
+          "on": "mdi:paw"
+        }
+      },
+      "power_hold": {
+        "default": "mdi:power-standby",
+        "state": {
+          "on": "mdi:power"
+        }
+      },
+      "climate": {
+        "default": "mdi:fan-off",
+        "state": {
+          "on": "mdi:fan"
+        }
+      },
+      "battery_preheating": {
+        "default": "mdi:heat-wave",
+        "state": {
+          "on": "mdi:heat-wave"
+        }
+      },
+      "battery_warming": {
+        "default": "mdi:heat-wave",
+        "state": {
+          "on": "mdi:heat-wave"
+        }
+      },
+      "awake": {
+        "default": "mdi:sleep",
+        "state": {
+          "on": "mdi:car-connected"
+        }
+      }
+    },
+    "device_tracker": {
+      "location": {
+        "default": "mdi:car"
+      }
+    },
+    "sensor": {
+      "range": {
+        "default": "mdi:map-marker-distance"
+      },
+      "actual_range": {
+        "default": "mdi:road-variant"
+      },
+      "range_achieved": {
+        "default": "mdi:percent-outline"
+      },
+      "mileage": {
+        "default": "mdi:counter"
+      },
+      "state": {
+        "default": "mdi:car",
+        "state": {
+          "driving": "mdi:steering",
+          "charging": "mdi:ev-station",
+          "parked": "mdi:car-brake-parking",
+          "swap": "mdi:battery-sync"
+        }
+      },
+      "state_since": {
+        "default": "mdi:timeline-clock-outline"
+      },
+      "geofence": {
+        "default": "mdi:map-marker-radius"
+      },
+      "charge_minutes_left": {
+        "default": "mdi:timer-sand"
+      },
+      "charge_full_at": {
+        "default": "mdi:battery-clock"
+      },
+      "charge_limit": {
+        "default": "mdi:battery-lock"
+      },
+      "charge_energy_added": {
+        "default": "mdi:battery-plus"
+      },
+      "tyre_front_left": {
+        "default": "mdi:tire"
+      },
+      "tyre_front_right": {
+        "default": "mdi:tire"
+      },
+      "tyre_rear_left": {
+        "default": "mdi:tire"
+      },
+      "tyre_rear_right": {
+        "default": "mdi:tire"
+      },
+      "sampled_at": {
+        "default": "mdi:clock-check-outline"
+      },
+      "software_version": {
+        "default": "mdi:chip"
+      },
+      "update_download": {
+        "default": "mdi:download"
+      },
+      "update_install": {
+        "default": "mdi:progress-wrench"
+      }
+    }
+  }
+}
